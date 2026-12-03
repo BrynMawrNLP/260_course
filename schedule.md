@@ -38,6 +38,9 @@ The schedule is tentative and will be updated as the term progresses. Complete e
         {% if meeting.handouts %}
           <br><a href="{{ meeting.handouts | relative_url }}">[handout]</a>
         {% endif %}
+        {% if meeting.notebook %}
+          <br><a href="{{ meeting.notebook | relative_url }}">[notebook]</a>
+        {% endif %}
       </td>
       <td>
         {% for reading in meeting.readings %}

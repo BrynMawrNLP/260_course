@@ -165,7 +165,7 @@
         - title: "Crash Course Statistics, episodes 18–21, 26, and 27"
           url: "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNM_Y-bUAhblSAdWRnmBUcr"
       assignments:
-        - title: "Logistic Regression and visualization"
+        - title: "HW07: Logistic Regression and visualization"
           url: "hw/HW07.html"
           deadline: "2026-11-11"
     - date: 2026-11-05
@@ -173,61 +173,69 @@
 - name: "Theme 4 · Statistical Inference"
   lectures:
     - date: 2026-11-10
-      title: "Confidence intervals and the bootstrap"
+      title: "Lecture 18: PCA<br>Centeral Limit Theoreom"
+      handouts: handouts/handout18.pdf
       readings:
         - title: "Bootstrap demonstration by Sara Mathieson"
           url: "https://hc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cb71daf4-e850-4737-97d8-b0bc015b0359"
+        - title: "Data140 Online Textbook Chapter 14.5"
+          url: "https://data140.org/textbook/content/chapter-14/central-limit-theorem/"
       assignments:
-        - title: "Principal Component Analysis"
+        - title: "HW08: Principal Component Analysis"
+          url: "hw/HW08.html"
           deadline: "2026-11-17"
     - date: 2026-11-12
-      title: "Bagging and random forests"
-
-- name: "Theme 5 · Unsupervised Learning"
-  lectures:
-    - date: 2026-11-17
-      title: "Dimensionality reduction: PCA and t-SNE"
+      title: "Lecture 19: Simulation based statistical inference"
+      slides: slides/lecture19.pdf
       readings:
-        - title: "Daumé, Chapter 15 (K-means)"
-          url: "http://ciml.info/"
-      assignments:
-        - title: "Dimensionality reduction and clustering"
+        - title: "Inferential Thinking Chapter 10"
+          url: "https://inferentialthinking.com/chapters/10/sampling-and-empirical-distributions/"
+        - title: "Inferential Thinking Chapter 11"
+          url: "https://inferentialthinking.com/chapters/11/testing-hypotheses/"
+        - title: "Data140 Online Textbook Chapter 12.1"
+          url: "https://data140.org/textbook/content/chapter-12/definition/"
+
+    - date: 2026-11-17
+      title: "Lecture 20<br>Confidence Interval <br> Boostrapping"
+      slides: slides/lecture20.pdf
+      notebook: handouts/Lecture_19_20.ipynb
+      readings:
+        - title: "Inferential Thinking Chapter 13.2-13.4"
+          url: "https://inferentialthinking.com/chapters/13/2/bootstrap/"
     - date: 2026-11-19
-      title: "<strong>Midterm 2</strong>"
+      title: "Lecture 21<br>Review for Midterm 2"
+      slides: slides/lecture21.pdf
 
     - date: 2026-11-24
-      title: "Unsupervised Learning II: K-means, Gaussian mixture models, and KDE"
-      readings:
-        - title: "MML, Chapter 11 (Gaussian mixture models)"
-          url: "https://mml-book.github.io/"
-        - title: "Reynolds, Gaussian Mixture Models tutorial"
-          url: "http://leap.ee.iisc.ac.in/sriram/teaching/MLSP_16/refs/GMM_Tutorial_Reynolds.pdf"
-          optional: true
-      assignments:
-        - title: "Clustering and mixture models"
+      title: "<strong>Midterm</strong>"
     - date: 2026-11-26
       title: "Thanksgiving Break — no class"
       type: no_lecture
-
-- name: "Theme 6 · Neural Networks, Synthesis, and Review"
-  lectures:
     - date: 2026-12-01
-      title: "Missing data and neural-network foundations"
+      title: "Lecture 22: t-test (difference of means) <br> Ensemble learning <br> Random Forest <br> Bagging vs Boosting"
+      slides: slides/lecture21.pdf
+      notebook: handouts/Lecture_21-starter.ipynb
+      handouts: handouts/handout22.pdf
       readings:
-        - title: "Missing-data paper"
-          url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668100/"
-        - title: "Stanford CS231n, Neural Networks Part 1"
-          url: "https://cs231n.github.io/neural-networks-1/"
-      assignments:
-        - title: "Neural networks"
-    - date: 2026-12-03
-      title: "Deep learning and applications"
-      readings:
-        - title: "Karpathy, Neural Networks: Zero to Hero"
-          url: "https://karpathy.ai/zero-to-hero.html"
-          optional: true
+        - title: "Inferential Thinking Chapter 12"
+          url: "https://inferentialthinking.com/chapters/12/comparing-two-samples/"
+        - 
+          title: "Duame Chap 13"
+          url: "http://ciml.info/dl/v0_99/ciml-v0_99-ch13.pdf"
+        - 
+          title: "Ensemble Methods in Machine Learning by Tom Dietterich"
+          url: "https://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf"
+        - 
+          title: "(optional) ISL: Section 8.2"
+        - 
+          title: "(optional) Explaining the Success of AdaBoost and Random Forests as Interpolating Classifiers by Wyner et al (2017)"
+          url: "https://www.jmlr.org/papers/volume18/15-240/15-240.pdf"
 
+- name: "Theme 5 · Unsupervised Learning"
+  lectures:
+    - date: 2026-12-03
+      title: "Clustering: k-means"
     - date: 2026-12-08
-      title: "Data science synthesis and applications"
+      title: "Gaussian Mixture Models"
     - date: 2026-12-10
       title: "Course wrap-up and final-exam review"
